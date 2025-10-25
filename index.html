@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="hi" itemscope itemtype="https://schema.org/WebApplication">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="मुफ्त ऑनलाइन टूल्स - इमेज एडिटर, कैलकुलेटर, यूनिट कनवर्टर, नोट्स और भी बहुत कुछ। सभी टूल्स मुफ्त और आसान उपयोग के लिए।">
+    <meta name="keywords" content="मुफ्त टूल्स, ऑनलाइन टूल्स, इमेज एडिटर, कैलकुलेटर, यूनिट कनवर्टर, नोट्स, PDF टूल्स, वीडियो टूल्स">
+    <meta name="author" content="सर्व-उपकरण">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="सर्व-उपकरण - मुफ्त ऑनलाइन टूल्स">
+    <meta property="og:description" content="मुफ्त ऑनलाइन टूल्स - इमेज एडिटर, कैलकुलेटर, यूनिट कनवर्टर, नोट्स और भी बहुत कुछ">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sarv-upkaran.com">
+    <meta property="og:image" content="https://sarv-upkaran.com/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="सर्व-उपकरण - मुफ्त ऑनलाइन टूल्स">
+    <meta name="twitter:description" content="मुफ्त ऑनलाइन टूल्स - इमेज एडिटर, कैलकुलेटर, यूनिट कनवर्टर, नोट्स और भी बहुत कुछ">
+    <meta name="twitter:image" content="https://sarv-upkaran.com/twitter-image.jpg">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "सर्व-उपकरण - मुफ्त ऑनलाइन टूल्स",
+        "description": "मुफ्त ऑनलाइन टूल्स - इमेज एडिटर, कैलकुलेटर, यूनिट कनवर्टर, नोट्स और भी बहुत कुछ",
+        "url": "https://sarv-upkaran.com",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "permissions": "browser",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "INR"
+        },
+        "author": {
+            "@type": "Organization",
+            "name": "सर्व-उपकरण"
+        }
+    }
+    </script>
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://sarv-upkaran.com">
+    
+    <title>सर्व-उपकरण - मुफ्त ऑनलाइन टूल्स | इमेज एडिटर, कैलकुलेटर, यूनिट कनवर्टर</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #4a6fa5;
+            --secondary: #166088;
+            --accent: #4fc3a1;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 1.5rem 0;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo a {
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo i {
+            margin-right: 10px;
+            font-size: 2rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            padding: 0.5rem 0.8rem;
+            border-radius: 4px;
+        }
+
+        nav ul li a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .breadcrumb {
+            padding: 1rem 0;
+            background-color: #e9ecef;
+            margin-bottom: 2rem;
+        }
+
+        .breadcrumb a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .breadcrumb span {
+            color: #6c757d;
+        }
+
+        .hero {
+            padding: 4rem 0;
+            text-align: center;
+            background: linear-gradient(rgba(74, 111, 165, 0.9), rgba(22, 96, 136, 0.9)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400"><rect width="1200" height="400" fill="%234a6fa5"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #3da98a;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .tools-section {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--secondary);
+            position: relative;
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent);
+            margin: 0.5rem auto;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .tool-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .tool-card a {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .tool-icon {
+            background-color: var(--primary);
+            color: white;
+            font-size: 2.5rem;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .tool-content {
+            padding: 1.5rem;
+        }
+
+        .tool-content h3 {
+            margin-bottom: 0.8rem;
+            color: var(--secondary);
+        }
+
+        .tool-content p {
+            color: #666;
+            margin-bottom: 1.2rem;
+        }
+
+        .tool-page {
+            background-color: white;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-top: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        .tool-description {
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .tool-description h2 {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        .tool-description p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* Image Tools Styling */
+        .image-tool-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .upload-area {
+            border: 2px dashed #ccc;
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .upload-area:hover {
+            border-color: var(--primary);
+            background-color: #f8f9fa;
+        }
+
+        .upload-area.dragover {
+            border-color: var(--accent);
+            background-color: #e8f5e8;
+        }
+
+        .upload-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .image-preview {
+            max-width: 100%;
+            max-height: 400px;
+            margin: 1rem auto;
+            display: none;
+        }
+
+        .image-controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .control-group {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .control-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--secondary);
+        }
+
+        .control-group input[type="range"] {
+            width: 100%;
+        }
+
+        .filter-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .filter-btn {
+            padding: 0.8rem;
+            background-color: #f1f1f1;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn:hover {
+            background-color: #e0e0e0;
+        }
+
+        .filter-btn.active {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .download-btn {
+            background-color: var(--accent);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .download-btn:hover {
+            background-color: #3da98a;
+        }
+
+        .tool-actions {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        /* Other tools styling */
+        .calculator-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            max-width: 300px;
+            margin: 0 auto;
+        }
+
+        .calculator-display {
+            grid-column: span 4;
+            background-color: #f1f1f1;
+            padding: 15px;
+            text-align: right;
+            font-size: 1.5rem;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            overflow: hidden;
+        }
+
+        .calc-btn {
+            padding: 15px;
+            background-color: #e9ecef;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .calc-btn:hover {
+            background-color: #d8d8d8;
+        }
+
+        .calc-btn.operator {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .calc-btn.operator:hover {
+            background-color: var(--secondary);
+        }
+
+        .calc-btn.equals {
+            background-color: var(--accent);
+            color: white;
+        }
+
+        .calc-btn.equals:hover {
+            background-color: #3da98a;
+        }
+
+        .unit-converter {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .converter-row {
+            display: flex;
+            margin-bottom: 1rem;
+            align-items: center;
+        }
+
+        .converter-row input, .converter-row select {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+
+        .converter-row span {
+            margin: 0 10px;
+            font-weight: 600;
+        }
+
+        .notes-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .notes-input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .notes-list {
+            margin-top: 2rem;
+        }
+
+        .note-item {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 1rem;
+            border-left: 4px solid var(--accent);
+        }
+
+        .note-item p {
+            margin-bottom: 0.5rem;
+        }
+
+        .note-date {
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        .delete-note {
+            background-color: #ff6b6b;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            float: right;
+        }
+
+        .delete-note:hover {
+            background-color: #ff5252;
+        }
+
+        .seo-content {
+            margin: 3rem 0;
+            padding: 2rem;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+        }
+
+        .seo-content h2 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .seo-content h3 {
+            color: var(--primary);
+            margin: 1.5rem 0 1rem;
+        }
+
+        .seo-content p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .seo-content ul {
+            margin-left: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .seo-content li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+        }
+
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-links {
+            display: flex;
+            margin: 1.5rem 0;
+        }
+
+        .footer-links a {
+            color: white;
+            margin: 0 1rem;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        .copyright {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                margin-top: 1rem;
+                justify-content: center;
+            }
+
+            nav ul li {
+                margin: 0 0.5rem;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .tools-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .calculator-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .converter-row {
+                flex-direction: column;
+            }
+
+            .converter-row span {
+                margin: 10px 0;
+            }
+
+            .image-controls {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <i>🔧</i>
+                        <span>सर्व-उपकरण</span>
+                    </a>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">होम</a></li>
+                        <li><a href="image-tools.html">इमेज टूल्स</a></li>
+                        <li><a href="calculator.html">कैलकुलेटर</a></li>
+                        <li><a href="converter.html">कनवर्टर</a></li>
+                        <li><a href="notes.html">नोट्स</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <div class="breadcrumb container">
+        <a href="index.html">होम</a> > <span>सभी टूल्स</span>
+    </div>
+
+    <section class="hero">
+        <div class="container">
+            <h1>मुफ्त ऑनलाइन टूल्स - सभी जरूरतें एक जगह</h1>
+            <p>हमारी सर्व-उपकरण वेबसाइट आपको दैनिक उपयोग के लिए आवश्यक सभी टूल्स मुफ्त में प्रदान करती है। इमेज एडिटर, कैलकुलेटर, यूनिट कनवर्टर और बहुत कुछ!</p>
+            <a href="#tools" class="btn">टूल्स देखें</a>
+        </div>
+    </section>
+
+    <section class="tools-section" id="tools">
+        <div class="container">
+            <h2 class="section-title">हमारे लोकप्रिय टूल्स</h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <a href="image-editor.html">
+                        <div class="tool-icon">🖼️</div>
+                        <div class="tool-content">
+                            <h3>इमेज एडिटर</h3>
+                            <p>छवियों को संपादित करें, फ़िल्टर लगाएं, आकार बदलें और बहुत कुछ करें।</p>
+                            <button class="btn">उपयोग करें</button>
+                        </div>
+                    </a>
+                </div>
+                <div class="tool-card">
+                    <a href="image-converter.html">
+                        <div class="tool-icon">🔄</div>
+                        <div class="tool-content">
+                            <h3>इमेज कनवर्टर</h3>
+                            <p>छवियों को विभिन्न फॉर्मेट (JPG, PNG, WEBP) में परिवर्तित करें।</p>
+                            <button class="btn">उपयोग करें</button>
+                        </div>
+                    </a>
+                </div>
+                <div class="tool-card">
+                    <a href="calculator.html">
+                        <div class="tool-icon">🧮</div>
+                        <div class="tool-content">
+                            <h3>कैलकुलेटर</h3>
+                            <p>एक सरल और शक्तिशाली कैलकुलेटर जो आपकी सभी गणनाओं के लिए उपयुक्त है।</p>
+                            <button class="btn">उपयोग करें</button>
+                        </div>
+                    </a>
+                </div>
+                <div class="tool-card">
+                    <a href="unit-converter.html">
+                        <div class="tool-icon">📏</div>
+                        <div class="tool-content">
+                            <h3>यूनिट कनवर्टर</h3>
+                            <p>लंबाई, वजन, तापमान और अन्य इकाइयों के बीच आसानी से परिवर्तित करें।</p>
+                            <button class="btn">उपयोग करें</button>
+                        </div>
+                    </a>
+                </div>
+                <div class="tool-card">
+                    <a href="notes.html">
+                        <div class="tool-icon">📝</div>
+                        <div class="tool-content">
+                            <h3>नोट्स</h3>
+                            <p>अपने विचारों और महत्वपूर्ण जानकारी को सुरक्षित रखने के लिए नोट्स बनाएं।</p>
+                            <button class="btn">उपयोग करें</button>
+                        </div>
+                    </a>
+                </div>
+                <div class="tool-card">
+                    <a href="pdf-tools.html">
+                        <div class="tool-icon">📄</div>
+                        <div class="tool-content">
+                            <h3>PDF टूल्स</h3>
+                            <p>PDF फाइलों को संपादित करें, कन्वर्ट करें और मर्ज करें।</p>
+                            <button class="btn">उपयोग करें</button>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO Content Section -->
+    <section class="seo-content">
+        <div class="container">
+            <h2>सर्व-उपकरण - आपकी सभी डिजिटल जरूरतों का समाधान</h2>
+            
+            <h3>हमारे मुफ्त ऑनलाइन टूल्स के बारे में</h3>
+            <p>सर्व-उपकरण एक व्यापक ऑनलाइन प्लेटफॉर्म है जो उपयोगकर्ताओं को विभिन्न प्रकार के मुफ्त डिजिटल टूल्स प्रदान करता है। हमारा उद्देश्य आपकी दैनिक डिजिटल जरूरतों को पूरा करने के लिए एक स्थान प्रदान करना है।</p>
+            
+            <h3>हमारे प्रमुख टूल्स की सुविधाएँ</h3>
+            <ul>
+                <li><strong>इमेज एडिटिंग टूल्स:</strong> छवियों को संपादित करें, आकार बदलें, फ़िल्टर लगाएं और विभिन्न फॉर्मेट में कन्वर्ट करें</li>
+                <li><strong>कैलकुलेटर:</strong> बेसिक से एडवांस्ड गणनाओं के लिए पूरी तरह से कार्यात्मक कैलकुलेटर</li>
+                <li><strong>यूनिट कनवर्टर:</strong> लंबाई, वजन, तापमान, गति और अन्य इकाइयों के बीच आसान रूपांतरण</li>
+                <li><strong>नोट्स टूल:</strong> ऑनलाइन नोट्स बनाएं और प्रबंधित करें</li>
+                <li><strong>PDF टूल्स:</strong> PDF फाइलों को संपादित और परिवर्तित करें</li>
+            </ul>
+            
+            <h3>क्यों चुनें सर्व-उपकरण?</h3>
+            <p>हमारे टूल्स पूरी तरह से मुफ्त हैं, कोई रजिस्ट्रेशन आवश्यक नहीं है, और सभी टूल्स वेब ब्राउज़र में सीधे काम करते हैं। आपको किसी सॉफ्टवेयर को डाउनलोड या इंस्टॉल करने की आवश्यकता नहीं है।</p>
+            
+            <h3>सुरक्षा और गोपनीयता</h3>
+            <p>हम आपकी गोपनीयता को गंभीरता से लेते हैं। सभी फाइल प्रोसेसिंग आपके ब्राउज़र में स्थानीय रूप से होती है, और कोई भी डेटा हमारे सर्वर पर संग्रहीत नहीं किया जाता है।</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">
+                    <a href="index.html" style="color: white;">
+                        <i>🔧</i>
+                        <span>सर्व-उपकरण</span>
+                    </a>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">होम</a>
+                    <a href="about.html">हमारे बारे में</a>
+                    <a href="privacy.html">गोपनीयता नीति</a>
+                    <a href="contact.html">संपर्क करें</a>
+                    <a href="sitemap.html">साइटमैप</a>
+                </div>
+                <p class="copyright">© 2023 सर्व-उपकरण वेबसाइट. सभी अधिकार सुरक्षित.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple tool functionality for demo
+        document.addEventListener('DOMContentLoaded', function() {
+            // Update page title and description based on current page
+            updateSEOMetaTags();
+            
+            // Initialize any tool functionality needed on homepage
+            initializeHomepageTools();
+        });
+
+        function updateSEOMetaTags() {
+            // This would be more comprehensive in a real multi-page setup
+            const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+            
+            if (currentPage === 'index.html') {
+                document.title = "सर्व-उपकरण - मुफ्त ऑनलाइन टूल्स | इमेज एडिटर, कैलकुलेटर, यूनिट कनवर्टर";
+                document.querySelector('meta[name="description"]').setAttribute('content', 
+                    "मुफ्त ऑनलाइन टूल्स - इमेज एडिटर, कैलकुलेटर, यूनिट कनवर्टर, नोट्स और भी बहुत कुछ। सभी टूल्स मुफ्त और आसान उपयोग के लिए।");
+            }
+        }
+
+        function initializeHomepageTools() {
+            // Any initialization needed for homepage tools
+            console.log("सर्व-उपकरण वेबसाइट लोड हो गई है");
+        }
+
+        // Schema.org structured data for tools
+        const toolSchema = {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                        "@type": "SoftwareApplication",
+                        "name": "इमेज एडिटर",
+                        "description": "मुफ्त ऑनलाइन इमेज एडिटिंग टूल",
+                        "applicationCategory": "MultimediaApplication",
+                        "offers": {
+                            "@type": "Offer",
+                            "price": "0"
+                        }
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                        "@type": "SoftwareApplication",
+                        "name": "कैलकुलेटर",
+                        "description": "मुफ्त ऑनलाइन कैलकुलेटर",
+                        "applicationCategory": "BusinessApplication",
+                        "offers": {
+                            "@type": "Offer",
+                            "price": "0"
+                        }
+                    }
+                }
+            ]
+        };
+
+        // Add structured data to page
+        const script = document.createElement('script');
+        script.type = 'application/ld+json';
+        script.text = JSON.stringify(toolSchema);
+        document.head.appendChild(script);
+    </script>
+</body>
+</html>
